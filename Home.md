@@ -1,0 +1,3 @@
+# ZASS Wiki
+
+Initializing ZASS documentation...
